@@ -5,5 +5,5 @@ Esercizio su che cos'è una rete e come si collegano i dispositivi.
 
 ## Versiones / Versioni
 
-- 🇪🇸 [Documentación en español](./Documentacion-ES.md)
-- 🇮🇹 [Documentazione in italiano](./Documentazione-IT.md)
+- [Documentación en español](./Documentación-ES.md)
+- [Documentazione in italiano](./Documentazione-IT.md)
