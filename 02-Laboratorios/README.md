@@ -15,3 +15,4 @@ Laboratorios
 - [Laboratorio Capítulo 7 - Protocolos fundamentales](./Lab-Capitulo-7/README.md)
 - [Laboratorio Capítulo 8 - Modelos OSI y TCP/IP](./Lab-Capitulo-8/README.md)
 - [Laboratorio Capítulo 9 - Direccionamiento IPv4 y subnetting](./Lab-Capitulo-9/README.md)
+- [Laboratorio Capítulo 10 - NAT y PAT](./Lab-Capitulo-10/README.md)
