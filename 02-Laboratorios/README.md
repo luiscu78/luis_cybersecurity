@@ -13,3 +13,4 @@ Laboratorios
 - [Laboratorio Capítulo 5 - DNS](./Lab-Capitulo-5/README.md)
 - [Laboratorio Capítulo 6 - DHCP](./Lab-Capitulo-6/README.md)
 - [Laboratorio Capítulo 7 - Protocolos fundamentales](./Lab-Capitulo-7/README.md)
+- [Laboratorio Capítulo 8 - Modelos OSI y TCP/IP](./Lab-Capitulo-8/README.md)
