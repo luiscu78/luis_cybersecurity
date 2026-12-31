@@ -4,6 +4,5 @@ Repositorio de estudio y práctica en ciberseguridad. Incluye resúmenes de cap�
 
 ## Contenido
 
-- **01-Fundamentos-Redes** — Modelo ISO/OSI y resúmenes de capítulos de redes.
-- **02-Laboratorios** — Prácticas de firewall y planificación.
-- **03-GitHub-Practicas** — Ejercicios de flujo de trabajo con Git y GitHub.
+- **01-Fundamentos-Redes** — Modelo ISO/OSI y apuntes de fundamentos de redes.
+- **02-Laboratorios** — Prácticas y ejercicios realizados de ciberseguridad
