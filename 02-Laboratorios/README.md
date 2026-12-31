@@ -12,3 +12,4 @@ Laboratorios
 - [Laboratorio Capítulo 4 - TCP, UDP y puertos](./Lab-Capitulo-4/README.md)
 - [Laboratorio Capítulo 5 - DNS](./Lab-Capitulo-5/README.md)
 - [Laboratorio Capítulo 6 - DHCP](./Lab-Capitulo-6/README.md)
+- [Laboratorio Capítulo 7 - Protocolos fundamentales](./Lab-Capitulo-7/README.md)
