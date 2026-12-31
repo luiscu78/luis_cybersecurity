@@ -1,6 +1,7 @@
 02 - Laboratorios
 
 Pratiche ed esercizi svolti di cybersecurity.
+
 Prácticas y ejercicios realizados de ciberseguridad.
 
 Laboratorios
